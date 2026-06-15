@@ -1,0 +1,17 @@
+## Documentation
+
+- [Architecture](Architecture)
+- [Getting-Started](Getting-Started)
+- [Product-Requirements](Product-Requirements)
+- [API](API)
+- [Database » Schema](Database/Schema)
+- [Features » Menu-Management](Features/Menu-Management)
+- [Features » Order-Management](Features/Order-Management)
+- [Features » Stock-Management](Features/Stock-Management)
+- [Features » Reporting](Features/Reporting)
+- [Features » Notifications](Features/Notifications)
+- [Processes » Overview](Processes/Overview)
+- [Processes » Making-Provision](Processes/Making-Provision)
+- [Processes » Receiving-Payment](Processes/Receiving-Payment)
+- [Processes » Preparing-Dishes](Processes/Preparing-Dishes)
+- [Processes » Selling-Dishes](Processes/Selling-Dishes)
